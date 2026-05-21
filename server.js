@@ -5,7 +5,10 @@ const port = process.env.PORT || 8080;
 
 corsAnywhere
   .createServer({
-    originWhitelist: [],
+    originWhitelist: [
+      "https://viewer.tortoisecommunity.org",
+      "http://viewer.localhost.co:3000",
+    ],
 
     requireHeader: ["origin", "x-requested-with"],
     removeHeaders: ["cookie", "cookie2"],
