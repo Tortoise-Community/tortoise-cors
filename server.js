@@ -8,6 +8,7 @@ corsAnywhere
     originWhitelist: [
       "https://viewer.tyxc.org",
       "http://viewer.localhost.co:3000",
+      "https://posterboxd.com",
     ],
 
     requireHeader: ["origin", "x-requested-with"],
